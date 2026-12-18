@@ -13,6 +13,8 @@ Project Hub chung cho **Mini Project uitplans** và **đồ án chính TravelGo*
 
 ## TravelGo
 
+**[Bản xem giao diện TravelGo](https://trytravelgo.vercel.app/)**
+
 - [Thiết kế trên Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1)
 - [Thư mục video demo trên Google Drive](https://drive.google.com/drive/folders/1j3SIp4OSf510i6EiG4wnR5bkar8lqT67)
 - [Hồ sơ và minh chứng kiểm thử](https://github.com/haiphamt/is207-project-hub#hồ-sơ-bàn-giao-travelgo)

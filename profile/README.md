@@ -53,7 +53,7 @@ Project Hub chung cho **Mini Project uitplans** và **đồ án chính TravelGo*
 | Project Hub đã nộp | [haiphamt/is207-project-hub](https://github.com/haiphamt/is207-project-hub) |
 | Mini Project uitplans | [Website](https://uitplans.netlify.app/) · [Mã nguồn gốc](https://github.com/haiphamt/uitplans) · [Bản fork trong Organization](https://github.com/IS207-R11-Nhom5/uitplans) |
 | Trang Mini Project / Product Brief | [Notion uitplans](https://app.notion.com/p/3ee533490aed81f7ab5eee549942f2c3) |
-| Đồ án chính TravelGo | [Mã nguồn gốc](https://github.com/haiphamt/TravelGo) · [Bản fork trong Organization](https://github.com/IS207-R11-Nhom5/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
+| Đồ án chính TravelGo | [Hồ sơ và minh chứng](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn gốc](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
 | Theo dõi thay đổi | [PR uitplans](https://github.com/haiphamt/uitplans/pulls) · [Issues TravelGo](https://github.com/haiphamt/TravelGo/issues) |
 | Sơ đồ uitplans | [Activity, Sequence và Flowchart](https://uitplans.netlify.app/events.html) |
 | Video AI | [Google Drive](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link) — chờ nhóm bổ sung hai video |
@@ -118,7 +118,7 @@ Với TravelGo, lệnh kiểm tra và quy trình frontend/API/database được 
 ## Kiểm tra và triển khai
 
 - **uitplans:** build và triển khai bản frontend lên Netlify. Sau triển khai, kiểm tra Guest, Google callback, lưu/tải kế hoạch và các luồng vừa thay đổi. Chỉ xem công việc đã hoàn thành khi bản online được kiểm tra.
-- **TravelGo:** đang phát triển; đối chiếu tiến độ, môi trường và cách chạy tại repository gốc. Bản thiết kế không được dùng để khẳng định backend hoặc toàn bộ nghiệp vụ đã hoạt động.
+- **TravelGo:** có bản tích hợp demo cục bộ với Angular, Laravel và MySQL. [Hướng dẫn chạy](https://github.com/haiphamt/TravelGo#readme) · [Minh chứng kiểm thử](https://github.com/haiphamt/is207-project-hub#minh-chứng-kiểm-thử-travelgo)
 - **Khi có lỗi:** ghi cách tái hiện, người phụ trách, ảnh/log phù hợp và kết quả kiểm tra lại sau khi sửa.
 
 # Các dự án
@@ -143,19 +143,19 @@ Khám phá hướng nghề nghiệp, chọn kỹ năng và nguồn học, tạo 
 
 **Nền tảng khám phá địa điểm và lập lịch trình du lịch thông minh.**
 
-Phạm vi ban đầu gồm TP.HCM và Đà Lạt; Góc Địa Phương triển khai trước tại TP.HCM. Hướng phát triển gồm tìm địa điểm, lưu yêu thích, lập lịch trình, bình chọn cùng bạn bè, đánh giá và đóng góp có kiểm duyệt.
+TravelGo hỗ trợ khám phá địa điểm tại **TP.HCM**, mời bạn vào phòng để bình chọn điểm ghé và lưu kết quả thành lịch trình cá nhân. Góc Địa Phương giới thiệu các điểm bán nhỏ và hàng rong. Người dùng có thể gửi đề xuất địa điểm hoặc đề nghị quyền quản lý để quản trị viên xét duyệt.
 
 <a href="https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2">
   <img src="https://raw.githubusercontent.com/IS207-R11-Nhom5/.github/main/assets/travelgo-design.png" alt="Bản thiết kế TravelGo — Góc Địa Phương, dữ liệu minh họa" width="100%">
 </a>
 
-*Hình minh họa bản thiết kế giao diện Góc Địa Phương; không phải minh chứng toàn bộ chức năng đã triển khai.*
+*Thiết kế giao diện Góc Địa Phương trên Figma.*
 
-**Công nghệ đã chốt:** Angular/TypeScript, PHP/Laravel REST API, MySQL, Laravel Sanctum và Leaflet/OpenStreetMap.
+**Công nghệ:** Angular/TypeScript, Laravel REST API, MySQL, phiên web Laravel và Leaflet/OpenStreetMap.
 
-**Trạng thái:** đang phát triển. Phạm vi và tiến độ mới nhất được ghi tại repository TravelGo.
+**Trạng thái:** bản tích hợp chạy cục bộ để trình diễn. Chức năng xem trước gợi ý lịch trình dùng bộ mô phỏng.
 
-[Mã nguồn và tài liệu](https://github.com/haiphamt/TravelGo) · [Thiết kế Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2)
+[Hồ sơ TravelGo](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn và hướng dẫn chạy](https://github.com/haiphamt/TravelGo) · [Thiết kế Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2)
 
 # Tài liệu và minh chứng
 
@@ -167,4 +167,4 @@ Phạm vi ban đầu gồm TP.HCM và Đà Lạt; Góc Địa Phương triển k
 - [Hướng dẫn triển khai uitplans](https://github.com/haiphamt/uitplans/blob/main/docs/deployment.md).
 - [Video kiểm soát AI và so sánh công cụ AI — chờ bổ sung](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link).
 
-Cập nhật ngày **28/10/2026**. Các báo cáo kiểm thử giữ ngày thực hiện riêng.
+- [Hồ sơ bàn giao TravelGo](https://github.com/haiphamt/is207-project-hub#hồ-sơ-bàn-giao-travelgo) và [minh chứng kiểm thử theo từng phạm vi](https://github.com/haiphamt/is207-project-hub#minh-chứng-kiểm-thử-travelgo).

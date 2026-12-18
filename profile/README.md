@@ -11,6 +11,12 @@
 
 Project Hub chung cho **Mini Project uitplans** và **đồ án chính TravelGo**. Từ trang này có thể mở sản phẩm, mã nguồn, tài liệu, phân công và minh chứng kiểm thử của nhóm.
 
+## TravelGo
+
+- [Thiết kế trên Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1)
+- [Thư mục video demo trên Google Drive](https://drive.google.com/drive/folders/1j3SIp4OSf510i6EiG4wnR5bkar8lqT67)
+- [Hồ sơ và minh chứng kiểm thử](https://github.com/haiphamt/is207-project-hub#hồ-sơ-bàn-giao-travelgo)
+
 ## Danh sách thành viên
 
 | STT | MSSV | Họ và tên | Vai trò / phần phụ trách Mini Project | GitHub |
@@ -53,7 +59,7 @@ Project Hub chung cho **Mini Project uitplans** và **đồ án chính TravelGo*
 | Project Hub đã nộp | [haiphamt/is207-project-hub](https://github.com/haiphamt/is207-project-hub) |
 | Mini Project uitplans | [Website](https://uitplans.netlify.app/) · [Mã nguồn gốc](https://github.com/haiphamt/uitplans) · [Bản fork trong Organization](https://github.com/IS207-R11-Nhom5/uitplans) |
 | Trang Mini Project / Product Brief | [Notion uitplans](https://app.notion.com/p/3ee533490aed81f7ab5eee549942f2c3) |
-| Đồ án chính TravelGo | [Hồ sơ và minh chứng](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn gốc](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
+| Đồ án chính TravelGo | [Hồ sơ và minh chứng](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn gốc](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1) |
 | Theo dõi thay đổi | [PR uitplans](https://github.com/haiphamt/uitplans/pulls) · [Issues TravelGo](https://github.com/haiphamt/TravelGo/issues) |
 | Sơ đồ uitplans | [Activity, Sequence và Flowchart](https://uitplans.netlify.app/events.html) |
 | Video AI | [Google Drive](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link) — chờ nhóm bổ sung hai video |
@@ -145,7 +151,7 @@ Khám phá hướng nghề nghiệp, chọn kỹ năng và nguồn học, tạo 
 
 TravelGo hỗ trợ khám phá địa điểm tại **TP.HCM**, mời bạn vào phòng để bình chọn điểm ghé và lưu kết quả thành lịch trình cá nhân. Góc Địa Phương giới thiệu các điểm bán nhỏ và hàng rong. Người dùng có thể gửi đề xuất địa điểm hoặc đề nghị quyền quản lý để quản trị viên xét duyệt.
 
-<a href="https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2">
+<a href="https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1">
   <img src="https://raw.githubusercontent.com/IS207-R11-Nhom5/.github/main/assets/travelgo-design.png" alt="Bản thiết kế TravelGo — Góc Địa Phương, dữ liệu minh họa" width="100%">
 </a>
 
@@ -155,7 +161,7 @@ TravelGo hỗ trợ khám phá địa điểm tại **TP.HCM**, mời bạn vào
 
 **Trạng thái:** bản tích hợp chạy cục bộ để trình diễn. Chức năng xem trước gợi ý lịch trình dùng bộ mô phỏng.
 
-[Hồ sơ TravelGo](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn và hướng dẫn chạy](https://github.com/haiphamt/TravelGo) · [Thiết kế Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2)
+[Hồ sơ TravelGo](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn và hướng dẫn chạy](https://github.com/haiphamt/TravelGo) · [Thiết kế Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1)
 
 # Tài liệu và minh chứng
 

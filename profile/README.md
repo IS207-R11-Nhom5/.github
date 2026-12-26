@@ -13,7 +13,7 @@ Project Hub chung cho **Mini Project uitplans** và **đồ án chính TravelGo*
 
 ## TravelGo
 
-**[Bản xem giao diện TravelGo](https://trytravelgo.vercel.app/)**
+**Link web TravelGo** · [trytravelgo.vercel.app](https://trytravelgo.vercel.app/)
 
 - [Thiết kế trên Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1)
 - [Thư mục video demo trên Google Drive](https://drive.google.com/drive/folders/1j3SIp4OSf510i6EiG4wnR5bkar8lqT67)
@@ -61,7 +61,7 @@ Project Hub chung cho **Mini Project uitplans** và **đồ án chính TravelGo*
 | Project Hub đã nộp | [haiphamt/is207-project-hub](https://github.com/haiphamt/is207-project-hub) |
 | Mini Project uitplans | [Website](https://uitplans.netlify.app/) · [Mã nguồn gốc](https://github.com/haiphamt/uitplans) · [Bản fork trong Organization](https://github.com/IS207-R11-Nhom5/uitplans) |
 | Trang Mini Project / Product Brief | [Notion uitplans](https://app.notion.com/p/3ee533490aed81f7ab5eee549942f2c3) |
-| Đồ án chính TravelGo | [Hồ sơ và minh chứng](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn gốc](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1) |
+| Đồ án chính TravelGo | [trytravelgo.vercel.app](https://trytravelgo.vercel.app/) · [Hồ sơ và minh chứng](https://github.com/haiphamt/is207-project-hub#đồ-án-chính--travelgo) · [Mã nguồn gốc](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1) |
 | Theo dõi thay đổi | [PR uitplans](https://github.com/haiphamt/uitplans/pulls) · [Issues TravelGo](https://github.com/haiphamt/TravelGo/issues) |
 | Sơ đồ uitplans | [Activity, Sequence và Flowchart](https://uitplans.netlify.app/events.html) |
 | Video AI | [Google Drive](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link) — chờ nhóm bổ sung hai video |
